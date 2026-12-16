@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentry MCP (MCP server) | Patchbay by Hiprex Labs</title>
+<meta name="description" content="Sentry MCP: Sentry's official MCP server for inspecting issues, errors, traces and logs, available as a hosted remote endpoint or a local… 8 of 8 facts verified, each with its source.">
+<link rel="canonical" href="https://hiprex-labs.github.io/patchbay/entries/mcp-sentry/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Patchbay by Hiprex Labs">
+<meta property="og:title" content="Sentry MCP (MCP server) | Patchbay by Hiprex Labs">
+<meta property="og:description" content="Sentry MCP: Sentry's official MCP server for inspecting issues, errors, traces and logs, available as a hosted remote endpoint or a local… 8 of 8 facts verified, each with its source.">
+<meta property="og:url" content="https://hiprex-labs.github.io/patchbay/entries/mcp-sentry/">
+<meta property="og:image" content="https://hiprex-labs.github.io/patchbay/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Patchbay: a sourced map of the AI toolchain, by Hiprex Labs">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sentry MCP (MCP server) | Patchbay by Hiprex Labs">
+<meta name="twitter:description" content="Sentry MCP: Sentry's official MCP server for inspecting issues, errors, traces and logs, available as a hosted remote endpoint or a local… 8 of 8 facts verified, each with its source.">
+<meta name="twitter:image" content="https://hiprex-labs.github.io/patchbay/og.png">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="alternate" type="application/atom+xml" title="Patchbay changes" href="../../feed.xml">
+<link rel="stylesheet" href="../../static.css">
+<script src="../../theme-init.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="sh"><a class="brand" href="../../">Patchbay <span>by Hiprex Labs</span></a><nav aria-label="Primary"><a href="../../#/directory">Directory</a> <a href="../../#/wiring">Wiring</a> <a href="../../#/compare">Compare</a> <a href="../../#/rig">Rig builder</a> <a href="../../#/bench">Cost bench</a> <a href="../../#/ledger">Ledger</a></nav></header>
+<main id="main">
+<p class="crumb"><a href="../../entries/">All entries</a> &rsaquo; MCP servers</p>
+<h1><img src="../../logos/devicon-sentry-original.svg" alt="" width="36" height="36"> Sentry MCP</h1>
+<p class="kind">MCP server &middot; Sentry</p>
+<p class="lede">Sentry's official MCP server for inspecting issues, errors, traces and logs, available as a hosted remote endpoint or a local stdio server through the Sentry CLI. The older reference server is archived.</p>
+<p><a class="btn" href="../../#/directory?e=mcp-sentry">Open in the interactive directory</a> <a class="btn" href="../../#/wiring?focus=mcp-sentry">See its wiring</a></p>
+<p class="links"><a href="https://mcp.sentry.dev" rel="noopener noreferrer">Website</a> &middot; <a href="https://github.com/getsentry/sentry-mcp" rel="noopener noreferrer">Docs</a> &middot; <a href="https://github.com/getsentry/toolkit" rel="noopener noreferrer">Repository</a></p>
+<h2>Facts</h2><p class="muted">8 of 8 verified &middot; checked 2026-12-15. Each fact links to the page it came from.</p>
+<table><thead><tr><th scope="col">Fact</th><th scope="col">Value</th><th scope="col">Status</th><th scope="col">Source</th></tr></thead><tbody>
+<tr><th scope="row">Maintainer</th><td>Official (Sentry); repo getsentry/sentry-mcp now resolves to getsentry/toolkit. Reference server in modelcontextprotocol/servers is archived with no move</td><td><span class="st st-fact">Verified</span></td><td><a href="https://api.github.com/repos/getsentry/sentry-mcp" rel="noopener noreferrer">api.github.com</a></td></tr>
+<tr><th scope="row">Transport</th><td>Remote HTTP (https://mcp.sentry.dev/mcp) and stdio</td><td><span class="st st-fact">Verified</span></td><td><a href="https://github.com/getsentry/sentry-mcp" rel="noopener noreferrer">github.com</a></td></tr>
+<tr><th scope="row">Install / config</th><td>curl https://cli.sentry.dev/install -fsS | bash; sentry auth login; claude mcp add sentry -- sentry mcp (other clients: command sentry, args [mcp])<br><small class="muted">Remote config uses url https://mcp.sentry.dev/mcp</small></td><td><span class="st st-fact">Verified</span></td><td><a href="https://github.com/getsentry/sentry-mcp" rel="noopener noreferrer">github.com</a></td></tr>
+<tr><th scope="row">Capabilities</th><td>Skill categories inspect, triage, seer, project-management; named tools search_errors, search_traces, search_logs, search_issues (these need an LLM provider). Full tool list not given in README.</td><td><span class="st st-fact">Verified</span></td><td><a href="https://github.com/getsentry/sentry-mcp" rel="noopener noreferrer">github.com</a></td></tr>
+<tr><th scope="row">Auth</th><td>Remote: MCP OAuth (Bearer) or explicit Sentry token (Sentry-Bearer header); stdio: CLI login, SENTRY_AUTH_TOKEN overrides</td><td><span class="st st-fact">Verified</span></td><td><a href="https://github.com/getsentry/sentry-mcp" rel="noopener noreferrer">github.com</a></td></tr>
+<tr><th scope="row">License</th><td>FSL-1.1-ALv2 (npm @sentry/mcp-server); GitHub reports the repo licence as Other<br><small class="muted">Functional Source License is source-available, so open_source left null</small></td><td><span class="st st-fact">Verified</span></td><td><a href="https://registry.npmjs.org/@sentry/mcp-server/latest" rel="noopener noreferrer">registry.npmjs.org</a></td></tr>
+<tr><th scope="row">Latest version</th><td>@sentry/mcp-server 4.8.0 (npm latest)</td><td><span class="st st-fact">Verified</span></td><td><a href="https://registry.npmjs.org/@sentry/mcp-server/latest" rel="noopener noreferrer">registry.npmjs.org</a></td></tr>
+<tr><th scope="row">GitHub stars</th><td>994</td><td><span class="st st-fact">Verified</span></td><td><a href="https://api.github.com/repos/getsentry/sentry-mcp" rel="noopener noreferrer">api.github.com</a></td></tr>
+</tbody></table>
+<h2>Connections (3)</h2><ul class="conns">
+<li>Sentry MCP implements <a href="../../entries/integration-mcp/">Model Context Protocol (MCP)</a>, according to <a href="https://github.com/getsentry/sentry-mcp" rel="noopener noreferrer">github.com</a></li>
+<li>Sentry MCP works with <a href="../../entries/agent-claude-code/">Claude Code</a>, according to <a href="https://github.com/getsentry/sentry-mcp" rel="noopener noreferrer">github.com</a></li>
+<li>Sentry MCP works with <a href="../../entries/agent-codex-cli/">Codex CLI</a>, according to <a href="https://github.com/getsentry/sentry-mcp" rel="noopener noreferrer">github.com</a></li>
+</ul>
+<p class="report"><a href="https://github.com/Hiprex-Labs/patchbay/issues/new?labels=data-correction&amp;title=Data%20correction%3A%20Sentry%20MCP" rel="noopener noreferrer">Report a wrong or missing fact about Sentry MCP</a></p>
+</main>
+<footer class="sf"><p>Patchbay is an independent, sourced reference made by Hiprex Labs. Not affiliated with, sponsored by or endorsed by any vendor listed. Product names and logos belong to their owners.</p><p><a href="../../#/ledger">How facts are graded</a> &middot; <a href="../../entries/">All entries</a> &middot; <a href="../../guides/claude-code-vs-codex/">Claude Code vs Codex</a> &middot; <a href="../../guides/what-is-mcp/">What is MCP</a> &middot; <a href="../../guides/browser-testing/">Browser testing</a> &middot; <a href="https://github.com/Hiprex-Labs/patchbay/issues/new?labels=suggest-entry&amp;title=Suggest%20an%20entry%3A%20" rel="noopener noreferrer">Suggest an entry</a> &middot; <a href="../../feed.xml">Changes feed</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:hiprex-labs.github.io,2026:patchbay-changes</id>
+  <title>Patchbay changes</title>
+  <subtitle>Data and site changes to Patchbay by Hiprex Labs</subtitle>
+  <link rel="self" href="https://hiprex-labs.github.io/patchbay/feed.xml"/>
+  <link href="https://hiprex-labs.github.io/patchbay/"/>
+  <updated>2026-12-16T00:00:00Z</updated>
+  <author><name>Hiprex Labs</name></author>
+  <entry>
+    <id>tag:hiprex-labs.github.io,2026-12-16:patchbay-data-compatibility-claims-rebuilt-on-reviewed-evidence</id>
+    <title>Data: Compatibility claims rebuilt on reviewed evidence</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link href="https://hiprex-labs.github.io/patchbay/#/ledger?s=changes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Model and coding-agent verdicts no longer come from matching names in text. Each positive verdict now has a reviewed entry: Documented, Conditional or Possible; everything else reads Unknown.&lt;/li&gt;&lt;li&gt;8 stored model links now cite a page that actually names the model. Links whose cited page could not be re-confirmed are marked.&lt;/li&gt;&lt;li&gt;Claude Code latest version updated to v2.1.348, re-checked against the GitHub releases API.&lt;/li&gt;&lt;li&gt;Shared comparison and rig links open as previews, and nothing saved is replaced without your consent.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hiprex-labs.github.io,2026-12-15:patchbay-site-clearer-reading-pricing-tiers-and-phone-layout</id>
+    <title>Site: Clearer reading, pricing tiers and phone layout</title>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <link href="https://hiprex-labs.github.io/patchbay/#/ledger?s=changes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Directory: a plain-language introduction, a glossary, short readable values in &amp;quot;At a glance&amp;quot;, one number format, an overlay for the details panel so names are no longer cut, filters for free-to-start, own-hardware and open-weight entries, a verified-share meter per row, and cards on phones.&lt;/li&gt;&lt;li&gt;Entry pages: renames and discontinuations stated beside the name, one &amp;quot;checked&amp;quot; date instead of one per fact, long facts folded, similar entries, a &amp;quot;Report&amp;quot; link on every fact and a link to a standalone page for each entry that can be shared and found by search engines.&lt;/li&gt;&lt;li&gt;Wiring: the panel now always follows your selection (a resting pointer no longer lights up a different entry), short names, a calm default with a colour legend, and plain sentences for connections.&lt;/li&gt;&lt;li&gt;Compare: differences only by default, quick facts first, price and plan lines, a &amp;quot;Do these work together?&amp;quot; check, and searchable pickers.&lt;/li&gt;&lt;li&gt;Rig builder: start from any entry, three example rigs and a cost summary that opens the same rig in the Cost bench.&lt;/li&gt;&lt;li&gt;Cost bench: choose the price tier, count cached input, switch to euros, and a table of coding-agent subscription plans.&lt;/li&gt;&lt;li&gt;Motion design: flowing cable pulses, animated route tracing, eased value changes, a smooth theme change and a logo strip, all with a pause control and reduced-motion support.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:hiprex-labs.github.io,2026-12-15:patchbay-data-first-collection-run</id>
+    <title>Data: First collection run</title>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <link href="https://hiprex-labs.github.io/patchbay/#/ledger?s=changes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;65 entries (13 models, 14 coding agents, 12 developer tools, 8 skills, 12 MCP servers, 6 standards), 260 documented links and 597 facts, each with its source page and check date.&lt;/li&gt;&lt;li&gt;This release changes no entry, fact or price. Price tiers in the Cost bench and plans in the plan table are read from the existing price facts, and a script checks that every amount appears in the fact it came from.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+</feed>

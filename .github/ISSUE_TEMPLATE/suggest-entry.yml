@@ -1,0 +1,32 @@
+name: Suggest an entry
+description: A model, coding agent, developer tool, skill, MCP server or standard that belongs in Patchbay.
+labels: ["suggest-entry"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: ["AI model", "Coding agent", "Developer tool", "Skill", "MCP server", "Standard", "Not sure"]
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official page
+      description: The maker's own page. Entries need one so facts can be sourced.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong here?
+      description: What it connects to, and who would use it.
+  - type: markdown
+    attributes:
+      value: "Issues here are public. Please do not include personal or private information."

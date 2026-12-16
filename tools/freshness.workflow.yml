@@ -1,0 +1,45 @@
+name: Freshness check
+
+# Runs in the published site repository: tools/freshness-check.mjs reads data/dataset.json and reports drift in one issue.
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: freshness
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check sources, releases and stars
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node tools/freshness-check.mjs data/dataset.json --out "$RUNNER_TEMP/report.md"
+      - name: Open or update the freshness issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh label create freshness --description "Automated data freshness report" --color 5319e7 --force
+          number=$(gh issue list --label freshness --state all --limit 1 --json number --jq '.[0].number // empty')
+          if [ -z "$number" ]; then
+            gh issue create --title "Data freshness report" --label freshness --body-file "$RUNNER_TEMP/report.md"
+          else
+            state=$(gh issue view "$number" --json state --jq .state)
+            if [ "$state" = "CLOSED" ]; then gh issue reopen "$number"; fi
+            gh issue edit "$number" --body-file "$RUNNER_TEMP/report.md"
+          fi

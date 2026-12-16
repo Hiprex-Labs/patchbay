@@ -1,0 +1,30 @@
+name: Report a wrong or missing fact
+description: Something on a Patchbay entry is incorrect, out of date or missing.
+labels: ["data-correction"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The name of the entry, e.g. "Claude Code".
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Which fact
+      description: e.g. "Pricing" or "Licence".
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official page that shows the correct value
+      description: Facts are only changed when an official page confirms them.
+  - type: markdown
+    attributes:
+      value: "Issues here are public. Please do not include personal or private information."
