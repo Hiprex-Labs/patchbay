@@ -8,6 +8,13 @@
   <updated>2026-12-16T00:00:00Z</updated>
   <author><name>Hiprex Labs</name></author>
   <entry>
+    <id>tag:hiprex-labs.github.io,2026-12-16:patchbay-site-community-feedback-reviews-and-voting</id>
+    <title>Site: Community feedback, reviews and voting</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link href="https://hiprex-labs.github.io/patchbay/#/ledger?s=changes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Feedback, bug reports, suggestions, corrections and private security reports are now written on this site instead of on GitHub. They go to Hiprex Labs Arena, the service shared with Switchyard, and need no account.&lt;/li&gt;&lt;li&gt;Community reviews show approved feedback only, with ratings and filters. The list starts empty and nothing in it is made up.&lt;/li&gt;&lt;li&gt;Patchbay and Switchyard can be compared in eight categories. Voting opens once Arena has registered this release.&lt;/li&gt;&lt;li&gt;An optional reviewer profile keeps your submission history. A privacy notice explains what is sent, what can become public and how long it is kept.&lt;/li&gt;&lt;li&gt;Each entry type has a clearer icon, the introduction on phones is shorter, and the logo row pauses only while you point at a logo or reach it with the keyboard.&lt;/li&gt;&lt;li&gt;The pause button for moving parts was removed. Your system's reduced-motion setting still turns them off.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
     <id>tag:hiprex-labs.github.io,2026-12-16:patchbay-data-compatibility-claims-rebuilt-on-reviewed-evidence</id>
     <title>Data: Compatibility claims rebuilt on reviewed evidence</title>
     <updated>2026-12-16T00:00:00Z</updated>

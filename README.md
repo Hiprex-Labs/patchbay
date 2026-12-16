@@ -2,11 +2,13 @@
 
 A sourced wiring diagram of the AI toolchain: 65 models, coding agents, developer tools, skills, MCP servers and standards, 260 documented links between them, and 597 facts that each carry a grade (verified, estimate or unavailable), a source page and a check date.
 
-This repository holds only the **production build** (static files served by GitHub Pages). It has no backend, no accounts, no analytics and makes no third-party requests. Your comparison, rig and theme choice are kept in your own browser's `localStorage`.
+This repository holds only the **production build** (static files served by GitHub Pages). It needs no account and has no analytics or tracking. Your comparison, rig and theme choice are kept in your own browser's `localStorage`.
+
+The Community section (feedback, moderated reviews, voting, optional reviewer profiles) uses Hiprex Labs Arena, a separate service shared with Switchyard. The site contacts it only when you open reviews or the ballot, or send something. The privacy notice in that section says what is sent and how long it is kept.
 
 ## Views
 
-Directory, Wiring (patch-panel graph with a route tracer), Compare, Rig builder, Cost bench (labelled simulation), Ledger (how much of the data is verified).
+Directory, Wiring (patch-panel graph with a route tracer), Compare, Rig builder, Cost bench (labelled simulation), Ledger (how much of the data is verified), and Community at the foot of every page.
 
 ## Hosting notes
 
