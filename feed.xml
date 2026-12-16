@@ -8,6 +8,13 @@
   <updated>2026-12-16T00:00:00Z</updated>
   <author><name>Hiprex Labs</name></author>
   <entry>
+    <id>tag:hiprex-labs.github.io,2026-12-16:patchbay-site-cost-bench-sortable-ranking</id>
+    <title>Site: Cost bench: sortable ranking</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link href="https://hiprex-labs.github.io/patchbay/#/ledger?s=changes"/>
+    <content type="html">&lt;ul&gt;&lt;li&gt;Rank models by monthly cost, input, output or cached input price, context window, name or provider, in either order. Your choice is remembered in this browser.&lt;/li&gt;&lt;li&gt;Rows slide to their new place and bars and figures ease when you change volumes, caching, tiers or the order.&lt;/li&gt;&lt;li&gt;Models whose source states no figure for the chosen ranking are listed last without a rank. They are never counted as zero.&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
+  <entry>
     <id>tag:hiprex-labs.github.io,2026-12-16:patchbay-site-community-feedback-reviews-and-voting</id>
     <title>Site: Community feedback, reviews and voting</title>
     <updated>2026-12-16T00:00:00Z</updated>
