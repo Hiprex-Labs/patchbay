@@ -1,61 +1,45 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Notion MCP (MCP server) | Patchbay by Hiprex Labs</title>
-<meta name="description" content="Notion MCP: Notion's hosted MCP server that lets AI tools search a workspace, create and edit pages and manage databases. The open-source… 5 of 7 facts verified, each with its source.">
-<link rel="canonical" href="https://hiprex-labs.github.io/patchbay/entries/mcp-notion/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light dark">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Patchbay by Hiprex Labs">
-<meta property="og:title" content="Notion MCP (MCP server) | Patchbay by Hiprex Labs">
-<meta property="og:description" content="Notion MCP: Notion's hosted MCP server that lets AI tools search a workspace, create and edit pages and manage databases. The open-source… 5 of 7 facts verified, each with its source.">
-<meta property="og:url" content="https://hiprex-labs.github.io/patchbay/entries/mcp-notion/">
-<meta property="og:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Patchbay: a sourced map of the AI toolchain, by Hiprex Labs">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Notion MCP (MCP server) | Patchbay by Hiprex Labs">
-<meta name="twitter:description" content="Notion MCP: Notion's hosted MCP server that lets AI tools search a workspace, create and edit pages and manage databases. The open-source… 5 of 7 facts verified, each with its source.">
-<meta name="twitter:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-<link rel="alternate" type="application/atom+xml" title="Patchbay changes" href="../../feed.xml">
-<link rel="stylesheet" href="../../static.css">
-<script src="../../theme-init.js"></script>
+<title>Patchbay has moved</title>
+<link rel="canonical" href="https://patchbay-ai.pages.dev/entries/mcp-notion/">
+<script>// Inlined into every old-address page. Redirects at once, unless this browser holds data worth moving:
+// then the visitor chooses. Nothing from storage goes into the address.
+function patchbayGo(site, rel) {
+  var target = site + rel;
+  var has = false;
+  try {
+    if (!localStorage.getItem('patchbay.moveDone')) {
+      var filled = function (k) {
+        var v = localStorage.getItem(k);
+        return !!v && v !== '[]' && v !== '{"model":null,"agent":null,"extras":[]}';
+      };
+      has = ['patchbay.rig', 'patchbay.saved', 'patchbay.compare', 'patchbay.benchExtra', 'hiprex-arena-voter', 'hiprex-arena-reviewer'].some(filled);
+    }
+  } catch (e) { /* storage blocked */ }
+  if (!has) return location.replace(target);
+  document.addEventListener('DOMContentLoaded', function () {
+    var link = function (text, href, then) {
+      var p = document.createElement('p');
+      var a = p.appendChild(document.createElement('a'));
+      a.textContent = text;
+      a.href = href;
+      if (then) a.addEventListener('click', then);
+      return p;
+    };
+    var h = document.createElement('h1');
+    h.textContent = 'Patchbay has moved';
+    var info = document.createElement('p');
+    info.textContent = 'This browser has saved Patchbay data at this old address. You can bring it with you, or continue without it.';
+    document.body.replaceChildren(h, info,
+      link('Bring my data', site + 'move/#from=' + encodeURIComponent(rel)),
+      link('Continue without it', target, function () { try { localStorage.setItem('patchbay.moveDone', '1'); } catch (e) { /* ignore */ } }));
+  });
+}
+patchbayGo("https://patchbay-ai.pages.dev/", "entries/mcp-notion/" + location.search + location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://patchbay-ai.pages.dev/entries/mcp-notion/"></noscript>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="sh"><a class="brand" href="../../">Patchbay <span>by Hiprex Labs</span></a><nav aria-label="Primary"><a href="../../#/directory">Directory</a> <a href="../../#/wiring">Wiring</a> <a href="../../#/compare">Compare</a> <a href="../../#/rig">Rig builder</a> <a href="../../#/bench">Cost bench</a> <a href="../../#/ledger">Ledger</a></nav></header>
-<main id="main">
-<p class="crumb"><a href="../../entries/">All entries</a> &rsaquo; MCP servers</p>
-<h1><img src="../../logos/devicon-notion-original.svg" alt="" width="36" height="36"> Notion MCP</h1>
-<p class="kind">MCP server &middot; Notion</p>
-<p class="lede">Notion's hosted MCP server that lets AI tools search a workspace, create and edit pages and manage databases. The open-source local notion-mcp-server is described by Notion as no longer actively maintained.</p>
-<p><a class="btn" href="../../#/directory?e=mcp-notion">Open in the interactive directory</a> <a class="btn" href="../../#/wiring?focus=mcp-notion">See its wiring</a></p>
-<p class="links"><a href="https://developers.notion.com/docs/mcp" rel="noopener noreferrer">Website</a> &middot; <a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">Docs</a></p>
-<h2>Facts</h2><p class="muted">5 of 7 verified &middot; checked 2026-12-15. Each fact links to the page it came from.</p>
-<table><thead><tr><th scope="col">Fact</th><th scope="col">Value</th><th scope="col">Status</th><th scope="col">Source</th></tr></thead><tbody>
-<tr><th scope="row">Maintainer</th><td>Official (Notion)</td><td><span class="st st-fact">Verified</span></td><td><a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">developers.notion.com</a></td></tr>
-<tr><th scope="row">Transport</th><td>Streamable HTTP at https://mcp.notion.com/mcp; legacy SSE endpoint retiring 2027-02-23</td><td><span class="st st-fact">Verified</span></td><td><a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">developers.notion.com</a></td></tr>
-<tr><th scope="row">Install / config</th><td>claude mcp add --transport http notion https://mcp.notion.com/mcp<br><small class="muted">Codex: [mcp_servers.notion] url = https://mcp.notion.com/mcp; stdio fallback via npx -y mcp-remote</small></td><td><span class="st st-fact">Verified</span></td><td><a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">developers.notion.com</a></td></tr>
-<tr><th scope="row">Capabilities</th><td>Tool categories: search and read, collaborate, create and organize pages, manage databases and views, work with files, reuse instructions and delegate work, manage time. Individual tool names not verified</td><td><span class="st st-fact">Verified</span></td><td><a href="https://developers.notion.com/docs/mcp-supported-tools" rel="noopener noreferrer">developers.notion.com</a></td></tr>
-<tr><th scope="row">Auth</th><td>OAuth via browser sign-in; Business/Enterprise workspace owners can create an MCP token and send it as a bearer token</td><td><span class="st st-fact">Verified</span></td><td><a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">developers.notion.com</a></td></tr>
-<tr><th scope="row">License</th><td><span class="muted">Left blank: could not be confirmed</span><br><small class="muted">Hosted service; no licence stated</small></td><td><span class="st st-unavailable">Unavailable</span></td><td><a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">developers.notion.com</a></td></tr>
-<tr><th scope="row">Latest version</th><td><span class="muted">Left blank: could not be confirmed</span></td><td><span class="st st-unavailable">Unavailable</span></td><td><a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">developers.notion.com</a></td></tr>
-</tbody></table>
-<h2>Connections (5)</h2><ul class="conns">
-<li>Notion MCP implements <a href="../../entries/integration-mcp/">Model Context Protocol (MCP)</a>, according to <a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">developers.notion.com</a></li>
-<li>Notion MCP works with <a href="../../entries/agent-codex-cli/">Codex CLI</a>, according to <a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">developers.notion.com</a></li>
-<li>Notion MCP works with <a href="../../entries/agent-claude-code/">Claude Code</a>, according to <a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">developers.notion.com</a></li>
-<li>Notion MCP works with <a href="../../entries/agent-cursor/">Cursor (now Grok Build)</a>, according to <a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">developers.notion.com</a></li>
-<li>Notion MCP works with <a href="../../entries/agent-github-copilot/">GitHub Copilot</a>, according to <a href="https://developers.notion.com/docs/get-started-with-mcp" rel="noopener noreferrer">developers.notion.com</a></li>
-</ul>
-<p class="report"><a href="../../#/directory?e=mcp-notion&amp;fb=correction">Report a wrong or missing fact about Notion MCP</a></p>
-<!-- patchbay-pricing --><section aria-labelledby="verified-pricing"><h2 id="verified-pricing">Verified pricing</h2><p>No verified structured plans available.</p><p><a href="../../pricing/?id=mcp-notion">Browse pricing and free alternatives</a></p></section><!-- patchbay-pricing --></main>
-<footer class="sf"><p>Patchbay is an independent, sourced reference made by Hiprex Labs. Not affiliated with, sponsored by or endorsed by any vendor listed. Product names and logos belong to their owners.</p><p><a href="../../#/ledger">How facts are graded</a> &middot; <a href="../../entries/">All entries</a> &middot; <a href="../../guides/claude-code-vs-codex/">Claude Code vs Codex</a> &middot; <a href="../../guides/what-is-mcp/">What is MCP</a> &middot; <a href="../../guides/browser-testing/">Browser testing</a> &middot; <a href="../../#/directory?fb=suggest">Suggest an entry</a> &middot; <a href="../../feed.xml">Changes feed</a></p></footer>
-</body>
+<body><p>Patchbay has moved to <a href="https://patchbay-ai.pages.dev/entries/mcp-notion/">https://patchbay-ai.pages.dev/entries/mcp-notion/</a>.</p></body>
 </html>

@@ -1,62 +1,45 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Command A+ (AI model) | Patchbay by Hiprex Labs</title>
-<meta name="description" content="Command A+: Cohere's newest Command model: a 218B-total / 25B-active mixture-of-experts with vision input, tool use, reasoning and… 8 of 11 facts verified, each with its source.">
-<link rel="canonical" href="https://hiprex-labs.github.io/patchbay/entries/model-command/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light dark">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Patchbay by Hiprex Labs">
-<meta property="og:title" content="Command A+ (AI model) | Patchbay by Hiprex Labs">
-<meta property="og:description" content="Command A+: Cohere's newest Command model: a 218B-total / 25B-active mixture-of-experts with vision input, tool use, reasoning and… 8 of 11 facts verified, each with its source.">
-<meta property="og:url" content="https://hiprex-labs.github.io/patchbay/entries/model-command/">
-<meta property="og:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Patchbay: a sourced map of the AI toolchain, by Hiprex Labs">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Command A+ (AI model) | Patchbay by Hiprex Labs">
-<meta name="twitter:description" content="Command A+: Cohere's newest Command model: a 218B-total / 25B-active mixture-of-experts with vision input, tool use, reasoning and… 8 of 11 facts verified, each with its source.">
-<meta name="twitter:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-<link rel="alternate" type="application/atom+xml" title="Patchbay changes" href="../../feed.xml">
-<link rel="stylesheet" href="../../static.css">
-<script src="../../theme-init.js"></script>
+<title>Patchbay has moved</title>
+<link rel="canonical" href="https://patchbay-ai.pages.dev/entries/model-command/">
+<script>// Inlined into every old-address page. Redirects at once, unless this browser holds data worth moving:
+// then the visitor chooses. Nothing from storage goes into the address.
+function patchbayGo(site, rel) {
+  var target = site + rel;
+  var has = false;
+  try {
+    if (!localStorage.getItem('patchbay.moveDone')) {
+      var filled = function (k) {
+        var v = localStorage.getItem(k);
+        return !!v && v !== '[]' && v !== '{"model":null,"agent":null,"extras":[]}';
+      };
+      has = ['patchbay.rig', 'patchbay.saved', 'patchbay.compare', 'patchbay.benchExtra', 'hiprex-arena-voter', 'hiprex-arena-reviewer'].some(filled);
+    }
+  } catch (e) { /* storage blocked */ }
+  if (!has) return location.replace(target);
+  document.addEventListener('DOMContentLoaded', function () {
+    var link = function (text, href, then) {
+      var p = document.createElement('p');
+      var a = p.appendChild(document.createElement('a'));
+      a.textContent = text;
+      a.href = href;
+      if (then) a.addEventListener('click', then);
+      return p;
+    };
+    var h = document.createElement('h1');
+    h.textContent = 'Patchbay has moved';
+    var info = document.createElement('p');
+    info.textContent = 'This browser has saved Patchbay data at this old address. You can bring it with you, or continue without it.';
+    document.body.replaceChildren(h, info,
+      link('Bring my data', site + 'move/#from=' + encodeURIComponent(rel)),
+      link('Continue without it', target, function () { try { localStorage.setItem('patchbay.moveDone', '1'); } catch (e) { /* ignore */ } }));
+  });
+}
+patchbayGo("https://patchbay-ai.pages.dev/", "entries/model-command/" + location.search + location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://patchbay-ai.pages.dev/entries/model-command/"></noscript>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="sh"><a class="brand" href="../../">Patchbay <span>by Hiprex Labs</span></a><nav aria-label="Primary"><a href="../../#/directory">Directory</a> <a href="../../#/wiring">Wiring</a> <a href="../../#/compare">Compare</a> <a href="../../#/rig">Rig builder</a> <a href="../../#/bench">Cost bench</a> <a href="../../#/ledger">Ledger</a></nav></header>
-<main id="main">
-<p class="crumb"><a href="../../entries/">All entries</a> &rsaquo; AI models</p>
-<h1><img src="../../logos/lobe-cohere-color.svg" alt="" width="36" height="36"> Command A+</h1>
-<p class="kind">AI model &middot; Cohere &middot; first released 2026-05-20</p>
-<p class="lede">Cohere's newest Command model: a 218B-total / 25B-active mixture-of-experts with vision input, tool use, reasoning and translation, released with Apache 2.0 weights.</p>
-<p><a class="btn" href="../../#/directory?e=model-command">Open in the interactive directory</a> <a class="btn" href="../../#/wiring?focus=model-command">See its wiring</a></p>
-<p class="links"><a href="https://cohere.com" rel="noopener noreferrer">Website</a> &middot; <a href="https://docs.cohere.com/docs/command-a-plus" rel="noopener noreferrer">Docs</a></p>
-<h2>Facts</h2><p class="muted">8 of 11 verified &middot; checked 2026-12-15. Each fact links to the page it came from.</p>
-<table><thead><tr><th scope="col">Fact</th><th scope="col">Value</th><th scope="col">Status</th><th scope="col">Source</th></tr></thead><tbody>
-<tr><th scope="row">Latest flagship</th><td>Command A+ (command-a-plus-05-2026)</td><td><span class="st st-fact">Verified</span></td><td><a href="https://docs.cohere.com/docs/models" rel="noopener noreferrer">docs.cohere.com</a></td></tr>
-<tr><th scope="row">Context window</th><td>128k tokens</td><td><span class="st st-fact">Verified</span></td><td><a href="https://docs.cohere.com/docs/models" rel="noopener noreferrer">docs.cohere.com</a></td></tr>
-<tr><th scope="row">Max output</th><td>64k tokens</td><td><span class="st st-fact">Verified</span></td><td><a href="https://docs.cohere.com/docs/models" rel="noopener noreferrer">docs.cohere.com</a></td></tr>
-<tr><th scope="row">Input price</th><td><span class="muted">Left blank: could not be confirmed</span><br><small class="muted">Cohere pricing page lists only legacy models</small></td><td><span class="st st-unavailable">Unavailable</span></td><td></td></tr>
-<tr><th scope="row">Output price</th><td><span class="muted">Left blank: could not be confirmed</span><br><small class="muted">Cohere pricing page lists only legacy models</small></td><td><span class="st st-unavailable">Unavailable</span></td><td></td></tr>
-<tr><th scope="row">Input modalities</th><td>Text and images</td><td><span class="st st-fact">Verified</span></td><td><a href="https://docs.cohere.com/docs/models" rel="noopener noreferrer">docs.cohere.com</a></td></tr>
-<tr><th scope="row">Output modalities</th><td>Text</td><td><span class="st st-fact">Verified</span></td><td><a href="https://docs.cohere.com/docs/command-a-plus" rel="noopener noreferrer">docs.cohere.com</a></td></tr>
-<tr><th scope="row">Open weights</th><td>Yes, Apache 2.0 on Hugging Face (CohereLabs/command-a-plus-05-2026-w4a4); 218B total / 25B active</td><td><span class="st st-fact">Verified</span></td><td><a href="https://docs.cohere.com/docs/command-a-plus" rel="noopener noreferrer">docs.cohere.com</a></td></tr>
-<tr><th scope="row">Knowledge cutoff</th><td><span class="muted">Left blank: could not be confirmed</span><br><small class="muted">Not stated on the official pages fetched</small></td><td><span class="st st-unavailable">Unavailable</span></td><td></td></tr>
-<tr><th scope="row">Release date</th><td>May 20, 2026</td><td><span class="st st-fact">Verified</span></td><td><a href="https://docs.cohere.com/docs/command-a-plus" rel="noopener noreferrer">docs.cohere.com</a></td></tr>
-<tr><th scope="row">Availability</th><td>Cohere API, Microsoft Azure AI Foundry, OpenRouter (cohere/command-a-plus), Hugging Face weights</td><td><span class="st st-fact">Verified</span></td><td><a href="https://docs.cohere.com/docs/models" rel="noopener noreferrer">docs.cohere.com</a></td></tr>
-</tbody></table>
-<h2>Connections (2)</h2><ul class="conns">
-<li>Command A+ works with <a href="../../entries/tool-openrouter/">OpenRouter</a>, according to <a href="https://docs.cohere.com/docs/models" rel="noopener noreferrer">docs.cohere.com</a></li>
-<li>Command A+ works with <a href="../../entries/tool-hugging-face/">Hugging Face</a>, according to <a href="https://docs.cohere.com/docs/command-a-plus" rel="noopener noreferrer">docs.cohere.com</a></li>
-</ul>
-<p class="report"><a href="../../#/directory?e=model-command&amp;fb=correction">Report a wrong or missing fact about Command A+</a></p>
-<!-- patchbay-pricing --><section aria-labelledby="verified-pricing"><h2 id="verified-pricing">Verified pricing</h2><p>No verified structured plans available.</p><p><a href="../../pricing/?id=model-command">Browse pricing and free alternatives</a></p></section><!-- patchbay-pricing --></main>
-<footer class="sf"><p>Patchbay is an independent, sourced reference made by Hiprex Labs. Not affiliated with, sponsored by or endorsed by any vendor listed. Product names and logos belong to their owners.</p><p><a href="../../#/ledger">How facts are graded</a> &middot; <a href="../../entries/">All entries</a> &middot; <a href="../../guides/claude-code-vs-codex/">Claude Code vs Codex</a> &middot; <a href="../../guides/what-is-mcp/">What is MCP</a> &middot; <a href="../../guides/browser-testing/">Browser testing</a> &middot; <a href="../../#/directory?fb=suggest">Suggest an entry</a> &middot; <a href="../../feed.xml">Changes feed</a></p></footer>
-</body>
+<body><p>Patchbay has moved to <a href="https://patchbay-ai.pages.dev/entries/model-command/">https://patchbay-ai.pages.dev/entries/model-command/</a>.</p></body>
 </html>

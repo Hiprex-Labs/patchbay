@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patchbay has moved</title>
+<link rel="canonical" href="https://patchbay-ai.pages.dev/">
+<script>// Inlined into every old-address page. Redirects at once, unless this browser holds data worth moving:
+// then the visitor chooses. Nothing from storage goes into the address.
+function patchbayGo(site, rel) {
+  var target = site + rel;
+  var has = false;
+  try {
+    if (!localStorage.getItem('patchbay.moveDone')) {
+      var filled = function (k) {
+        var v = localStorage.getItem(k);
+        return !!v && v !== '[]' && v !== '{"model":null,"agent":null,"extras":[]}';
+      };
+      has = ['patchbay.rig', 'patchbay.saved', 'patchbay.compare', 'patchbay.benchExtra', 'hiprex-arena-voter', 'hiprex-arena-reviewer'].some(filled);
+    }
+  } catch (e) { /* storage blocked */ }
+  if (!has) return location.replace(target);
+  document.addEventListener('DOMContentLoaded', function () {
+    var link = function (text, href, then) {
+      var p = document.createElement('p');
+      var a = p.appendChild(document.createElement('a'));
+      a.textContent = text;
+      a.href = href;
+      if (then) a.addEventListener('click', then);
+      return p;
+    };
+    var h = document.createElement('h1');
+    h.textContent = 'Patchbay has moved';
+    var info = document.createElement('p');
+    info.textContent = 'This browser has saved Patchbay data at this old address. You can bring it with you, or continue without it.';
+    document.body.replaceChildren(h, info,
+      link('Bring my data', site + 'move/#from=' + encodeURIComponent(rel)),
+      link('Continue without it', target, function () { try { localStorage.setItem('patchbay.moveDone', '1'); } catch (e) { /* ignore */ } }));
+  });
+}
+var p = location.pathname; var b = "/patchbay/"; patchbayGo("https://patchbay-ai.pages.dev/", (p.indexOf(b) === 0 ? p.slice(b.length) : '') + location.search + location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://patchbay-ai.pages.dev/"></noscript>
+</head>
+<body><p>Patchbay has moved to <a href="https://patchbay-ai.pages.dev/">https://patchbay-ai.pages.dev/</a>.</p></body>
+</html>

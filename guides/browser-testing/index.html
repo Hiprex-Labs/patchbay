@@ -1,45 +1,45 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Browser testing with AI agents: Playwright and MCP | Patchbay</title>
-<meta name="description" content="Playwright, Playwright MCP and Chrome DevTools MCP: what each does, how it runs and which agents it lists, each with a source. Checked 15 December 2026.">
-<link rel="canonical" href="https://hiprex-labs.github.io/patchbay/guides/browser-testing/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light dark">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Patchbay by Hiprex Labs">
-<meta property="og:title" content="Browser testing with AI agents: Playwright and MCP | Patchbay">
-<meta property="og:description" content="Playwright, Playwright MCP and Chrome DevTools MCP: what each does, how it runs and which agents it lists, each with a source. Checked 15 December 2026.">
-<meta property="og:url" content="https://hiprex-labs.github.io/patchbay/guides/browser-testing/">
-<meta property="og:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Patchbay: a sourced map of the AI toolchain, by Hiprex Labs">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Browser testing with AI agents: Playwright and MCP | Patchbay">
-<meta name="twitter:description" content="Playwright, Playwright MCP and Chrome DevTools MCP: what each does, how it runs and which agents it lists, each with a source. Checked 15 December 2026.">
-<meta name="twitter:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-<link rel="alternate" type="application/atom+xml" title="Patchbay changes" href="../../feed.xml">
-<link rel="stylesheet" href="../../static.css">
-<script src="../../theme-init.js"></script>
+<title>Patchbay has moved</title>
+<link rel="canonical" href="https://patchbay-ai.pages.dev/guides/browser-testing/">
+<script>// Inlined into every old-address page. Redirects at once, unless this browser holds data worth moving:
+// then the visitor chooses. Nothing from storage goes into the address.
+function patchbayGo(site, rel) {
+  var target = site + rel;
+  var has = false;
+  try {
+    if (!localStorage.getItem('patchbay.moveDone')) {
+      var filled = function (k) {
+        var v = localStorage.getItem(k);
+        return !!v && v !== '[]' && v !== '{"model":null,"agent":null,"extras":[]}';
+      };
+      has = ['patchbay.rig', 'patchbay.saved', 'patchbay.compare', 'patchbay.benchExtra', 'hiprex-arena-voter', 'hiprex-arena-reviewer'].some(filled);
+    }
+  } catch (e) { /* storage blocked */ }
+  if (!has) return location.replace(target);
+  document.addEventListener('DOMContentLoaded', function () {
+    var link = function (text, href, then) {
+      var p = document.createElement('p');
+      var a = p.appendChild(document.createElement('a'));
+      a.textContent = text;
+      a.href = href;
+      if (then) a.addEventListener('click', then);
+      return p;
+    };
+    var h = document.createElement('h1');
+    h.textContent = 'Patchbay has moved';
+    var info = document.createElement('p');
+    info.textContent = 'This browser has saved Patchbay data at this old address. You can bring it with you, or continue without it.';
+    document.body.replaceChildren(h, info,
+      link('Bring my data', site + 'move/#from=' + encodeURIComponent(rel)),
+      link('Continue without it', target, function () { try { localStorage.setItem('patchbay.moveDone', '1'); } catch (e) { /* ignore */ } }));
+  });
+}
+patchbayGo("https://patchbay-ai.pages.dev/", "guides/browser-testing/" + location.search + location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://patchbay-ai.pages.dev/guides/browser-testing/"></noscript>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="sh"><a class="brand" href="../../">Patchbay <span>by Hiprex Labs</span></a><nav aria-label="Primary"><a href="../../#/directory">Directory</a> <a href="../../#/wiring">Wiring</a> <a href="../../#/compare">Compare</a> <a href="../../#/rig">Rig builder</a> <a href="../../#/bench">Cost bench</a> <a href="../../#/ledger">Ledger</a></nav></header>
-<main id="main" class="guide">
-<h1>Browser testing with AI coding agents</h1>
-<p class="kind">Records checked <time datetime="2026-12-15">15 December 2026</time></p>
-<h2>Short answer</h2><p>Which fits depends on the job. The grouping below is Patchbay's reading; the descriptions are the recorded values, checked 15 December 2026.</p><ul class="conns"><li><strong>Repeatable end-to-end tests:</strong> <a href="../../entries/tool-playwright/">Playwright</a>. End-to-end testing with test runner, assertions, isolation and parallelization; headless or headed; mobile emulation <a class="src" href="https://playwright.dev/docs/intro" rel="noopener noreferrer">source: playwright.dev</a></li><li><strong>An agent driving a browser:</strong> <a href="../../entries/mcp-playwright/">Playwright MCP</a>. Core tools: navigation, click, type, form fill, hover, drag, dropdowns, file upload, dialogs, snapshots, screenshots, JS evaluation, waits, console/network listing, tab management. Opt-in groups: config, network, storage, devtools, vision, pdf, testing. Also an unsafe browser_run_code_unsafe tool. <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></li><li><strong>Debugging and performance traces in a live Chrome:</strong> <a href="../../entries/mcp-chrome-devtools/">Chrome DevTools MCP</a>. Performance tracing and insights, network request analysis, screenshots, console messages with source-mapped stacks, Puppeteer-based browser automation; example tools navigate_page, take_screenshot <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: github.com</a></li></ul>
-<h2>Playwright, the test framework</h2><table><tbody><tr><th scope="row">What it does</th><td>End-to-end testing with test runner, assertions, isolation and parallelization; headless or headed; mobile emulation <a class="src" href="https://playwright.dev/docs/intro" rel="noopener noreferrer">source: playwright.dev</a></td></tr><tr><th scope="row">Language</th><td>APIs for Node.js (TypeScript/JavaScript), Python, Java and .NET <a class="src" href="https://playwright.dev/docs/intro" rel="noopener noreferrer">source: playwright.dev</a></td></tr><tr><th scope="row">Browsers</th><td>Chromium, WebKit, Firefox on Windows, Linux and macOS <a class="src" href="https://playwright.dev/docs/intro" rel="noopener noreferrer">source: playwright.dev</a></td></tr><tr><th scope="row">Deployment</th><td>Local or CI; installs browser binaries; requires Node.js 22.x, 24.x or 26.x for the Node package <a class="src" href="https://playwright.dev/docs/intro" rel="noopener noreferrer">source: playwright.dev</a></td></tr><tr><th scope="row">License</th><td>Apache-2.0 <a class="src" href="https://api.github.com/repos/microsoft/playwright" rel="noopener noreferrer">source: api.github.com</a></td></tr><tr><th scope="row">Latest version</th><td>1.66.0 (npm, PyPI and GitHub release, 2026-12-10) <a class="src" href="https://registry.npmjs.org/playwright/latest" rel="noopener noreferrer">source: registry.npmjs.org</a></td></tr></tbody></table>
-<h2>The two browser MCP servers</h2><table class="cmp"><caption class="muted">Records checked 15 December 2026</caption><thead><tr><th scope="col">Field</th><th scope="col"><a href="../../entries/mcp-playwright/">Playwright MCP</a></th><th scope="col"><a href="../../entries/mcp-chrome-devtools/">Chrome DevTools MCP</a></th></tr></thead><tbody><tr><th scope="row">Maintainer</th><td data-label="Playwright MCP">Vendor (Microsoft GitHub organization) <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></td><td data-label="Chrome DevTools MCP">Official (ChromeDevTools GitHub organization); GitHub repo is a read-only mirror of DevTools Frontend source <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: github.com</a></td></tr><tr><th scope="row">Capabilities</th><td data-label="Playwright MCP">Core tools: navigation, click, type, form fill, hover, drag, dropdowns, file upload, dialogs, snapshots, screenshots, JS evaluation, waits, console/network listing, tab management. Opt-in groups: config, network, storage, devtools, vision, pdf, testing. Also an unsafe browser_run_code_unsafe tool. <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></td><td data-label="Chrome DevTools MCP">Performance tracing and insights, network request analysis, screenshots, console messages with source-mapped stacks, Puppeteer-based browser automation; example tools navigate_page, take_screenshot <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: github.com</a></td></tr><tr><th scope="row">Transport</th><td data-label="Playwright MCP">stdio (default, launched via npx or Docker); HTTP endpoint via --port (e.g. http://localhost:8931/mcp) <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></td><td data-label="Chrome DevTools MCP">Launched via npx by the client (stdio implied; README does not name it) <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: github.com</a></td></tr><tr><th scope="row">Install / config</th><td data-label="Playwright MCP">{&quot;mcpServers&quot;:{&quot;playwright&quot;:{&quot;command&quot;:&quot;npx&quot;,&quot;args&quot;:[&quot;@playwright/mcp@latest&quot;]}}} <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></td><td data-label="Chrome DevTools MCP">{&quot;mcpServers&quot;:{&quot;chrome-devtools&quot;:{&quot;command&quot;:&quot;npx&quot;,&quot;args&quot;:[&quot;-y&quot;,&quot;chrome-devtools-mcp@latest&quot;]}}} <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: github.com</a></td></tr><tr><th scope="row">Auth</th><td data-label="Playwright MCP">No server authentication described; README states Playwright MCP is not a security boundary; host checks via --allowed-hosts <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></td><td data-label="Chrome DevTools MCP"><span class="muted">Left blank: could not be confirmed</span> <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: github.com</a></td></tr><tr><th scope="row">License</th><td data-label="Playwright MCP">Apache-2.0 <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></td><td data-label="Chrome DevTools MCP">BSD-3-Clause (GitHub API) <a class="src" href="https://api.github.com/repos/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: api.github.com</a></td></tr><tr><th scope="row">Latest version</th><td data-label="Playwright MCP">v0.0.87 (published 2026-12-10) <a class="src" href="https://api.github.com/repos/microsoft/playwright-mcp/releases/latest" rel="noopener noreferrer">source: api.github.com</a></td><td data-label="Chrome DevTools MCP">chrome-devtools-mcp v1.16.0 (published 2026-12-09) <a class="src" href="https://api.github.com/repos/ChromeDevTools/chrome-devtools-mcp/releases/latest" rel="noopener noreferrer">source: api.github.com</a></td></tr></tbody></table>
-<h2>Coding agents each server's page lists</h2><h3>Playwright MCP</h3><ul class="conns"><li><a href="../../entries/agent-claude-code/">Claude Code</a> <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-codex-cli/">Codex CLI</a> <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-github-copilot/">GitHub Copilot</a> <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-cursor/">Cursor (now Grok Build)</a> <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-gemini-cli/">Gemini CLI</a> <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-opencode/">OpenCode</a> <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-windsurf/">Windsurf (now Devin Desktop)</a> <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-cline/">Cline</a> <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-amp/">Amp</a> <a class="src" href="https://github.com/microsoft/playwright-mcp" rel="noopener noreferrer">source: github.com</a></li></ul><h3>Chrome DevTools MCP</h3><ul class="conns"><li><a href="../../entries/agent-claude-code/">Claude Code</a> <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-codex-cli/">Codex CLI</a> <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-gemini-cli/">Gemini CLI</a> <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-github-copilot/">GitHub Copilot</a> <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: github.com</a></li><li><a href="../../entries/agent-cursor/">Cursor (now Grok Build)</a> <a class="src" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener noreferrer">source: github.com</a></li></ul>
-<h2>Limits</h2><ul class="conns"><li>Patchbay did not install or test any of these products together. A shared protocol, or a client named on a vendor page, is not tested compatibility.</li><li>Values are what the cited page said on its check date. Open the source before relying on a price, version or number.</li><li>Connection listings cite a source page but carry no separate check date of their own.</li><li>Only these three entries are covered. Other browser testing tools exist and are not assessed here.</li><li>No reliability, speed or token-use measurements were made.</li></ul>
-<p><a class="btn" href="../../#/compare?ids=tool-playwright,mcp-playwright,mcp-chrome-devtools">Compare the three in the interactive app</a> <a class="btn" href="../../#/wiring?focus=mcp-playwright">See the wiring</a></p>
-</main>
-<footer class="sf"><p>Patchbay is an independent, sourced reference made by Hiprex Labs. Not affiliated with, sponsored by or endorsed by any vendor listed. Product names and logos belong to their owners.</p><p><a href="../../#/ledger">How facts are graded</a> &middot; <a href="../../entries/">All entries</a> &middot; <a href="../../guides/claude-code-vs-codex/">Claude Code vs Codex</a> &middot; <a href="../../guides/what-is-mcp/">What is MCP</a> &middot; <a href="../../guides/browser-testing/">Browser testing</a> &middot; <a href="../../#/directory?fb=suggest">Suggest an entry</a> &middot; <a href="../../feed.xml">Changes feed</a></p></footer>
-</body>
+<body><p>Patchbay has moved to <a href="https://patchbay-ai.pages.dev/guides/browser-testing/">https://patchbay-ai.pages.dev/guides/browser-testing/</a>.</p></body>
 </html>

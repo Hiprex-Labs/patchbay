@@ -1,36 +1,45 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Patchbay: a sourced map of the AI toolchain, by Hiprex Labs</title>
-    <meta name="description" content="A sourced map of the AI toolchain: which models, coding agents, developer tools, skills and MCP servers work together. Every fact links to the page it came from. By Hiprex Labs." />
-    <meta name="color-scheme" content="light dark" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://hiprex-arena.hiprex-labs.workers.dev; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
-    <meta name="referrer" content="no-referrer" />
-    <link rel="canonical" href="https://hiprex-labs.github.io/patchbay/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Patchbay by Hiprex Labs" />
-    <meta property="og:title" content="Patchbay: a sourced map of the AI toolchain" />
-    <meta property="og:description" content="A sourced map of the AI toolchain: which models, coding agents, developer tools, skills and MCP servers work together. Every fact links to the page it came from. By Hiprex Labs." />
-    <meta property="og:url" content="https://hiprex-labs.github.io/patchbay/" />
-    <meta property="og:image" content="https://hiprex-labs.github.io/patchbay/og.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Patchbay: a sourced map of the AI toolchain, by Hiprex Labs" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Patchbay: a sourced map of the AI toolchain" />
-    <meta name="twitter:description" content="A sourced map of the AI toolchain: which models, coding agents, developer tools, skills and MCP servers work together. Every fact links to the page it came from. By Hiprex Labs." />
-    <meta name="twitter:image" content="https://hiprex-labs.github.io/patchbay/og.png" />
-    <link rel="alternate" type="application/atom+xml" title="Patchbay changes" href="./feed.xml" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <script src="./theme-init.js"></script>
-    <script type="module" crossorigin src="./assets/index-WpdXjjh6.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CbaHe17J.css">
-  <link rel="stylesheet" href="./pricing/bridge.css"><script type="module" src="./pricing/bridge.mjs"></script></head>
-  <body>
-    <a class="skip" href="#main">Skip to content</a>
-    <div id="root"></div>
-    <noscript>Patchbay needs JavaScript to run. It has no accounts and no tracking.</noscript>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patchbay has moved</title>
+<link rel="canonical" href="https://patchbay-ai.pages.dev/">
+<script>// Inlined into every old-address page. Redirects at once, unless this browser holds data worth moving:
+// then the visitor chooses. Nothing from storage goes into the address.
+function patchbayGo(site, rel) {
+  var target = site + rel;
+  var has = false;
+  try {
+    if (!localStorage.getItem('patchbay.moveDone')) {
+      var filled = function (k) {
+        var v = localStorage.getItem(k);
+        return !!v && v !== '[]' && v !== '{"model":null,"agent":null,"extras":[]}';
+      };
+      has = ['patchbay.rig', 'patchbay.saved', 'patchbay.compare', 'patchbay.benchExtra', 'hiprex-arena-voter', 'hiprex-arena-reviewer'].some(filled);
+    }
+  } catch (e) { /* storage blocked */ }
+  if (!has) return location.replace(target);
+  document.addEventListener('DOMContentLoaded', function () {
+    var link = function (text, href, then) {
+      var p = document.createElement('p');
+      var a = p.appendChild(document.createElement('a'));
+      a.textContent = text;
+      a.href = href;
+      if (then) a.addEventListener('click', then);
+      return p;
+    };
+    var h = document.createElement('h1');
+    h.textContent = 'Patchbay has moved';
+    var info = document.createElement('p');
+    info.textContent = 'This browser has saved Patchbay data at this old address. You can bring it with you, or continue without it.';
+    document.body.replaceChildren(h, info,
+      link('Bring my data', site + 'move/#from=' + encodeURIComponent(rel)),
+      link('Continue without it', target, function () { try { localStorage.setItem('patchbay.moveDone', '1'); } catch (e) { /* ignore */ } }));
+  });
+}
+patchbayGo("https://patchbay-ai.pages.dev/", "" + location.search + location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://patchbay-ai.pages.dev/"></noscript>
+</head>
+<body><p>Patchbay has moved to <a href="https://patchbay-ai.pages.dev/">https://patchbay-ai.pages.dev/</a>.</p></body>
 </html>

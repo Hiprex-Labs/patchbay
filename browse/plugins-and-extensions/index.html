@@ -1,45 +1,45 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plugins and extensions: 9 sourced listings | Patchbay</title>
-<meta name="description" content="9 plugins and extensions with what each does and links to its documentation, including Build Web Apps, Claude Code Hooks, Claude Code Official Plugins.">
-<link rel="canonical" href="https://hiprex-labs.github.io/patchbay/browse/plugins-and-extensions/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light dark">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Patchbay by Hiprex Labs">
-<meta property="og:title" content="Plugins and extensions: 9 sourced listings | Patchbay">
-<meta property="og:description" content="9 plugins and extensions with what each does and links to its documentation, including Build Web Apps, Claude Code Hooks, Claude Code Official Plugins.">
-<meta property="og:url" content="https://hiprex-labs.github.io/patchbay/browse/plugins-and-extensions/">
-<meta property="og:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Patchbay: a sourced map of the AI toolchain, by Hiprex Labs">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Plugins and extensions: 9 sourced listings | Patchbay">
-<meta name="twitter:description" content="9 plugins and extensions with what each does and links to its documentation, including Build Web Apps, Claude Code Hooks, Claude Code Official Plugins.">
-<meta name="twitter:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-<link rel="alternate" type="application/atom+xml" title="Patchbay changes" href="../../feed.xml">
-<link rel="stylesheet" href="../../static.css">
-<script src="../../theme-init.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Patchbay","item":"https://hiprex-labs.github.io/patchbay/"},{"@type":"ListItem","position":2,"name":"All entries","item":"https://hiprex-labs.github.io/patchbay/entries/"},{"@type":"ListItem","position":3,"name":"Plugins and extensions","item":"https://hiprex-labs.github.io/patchbay/browse/plugins-and-extensions/"}]}</script>
+<title>Patchbay has moved</title>
+<link rel="canonical" href="https://patchbay-ai.pages.dev/browse/plugins-and-extensions/">
+<script>// Inlined into every old-address page. Redirects at once, unless this browser holds data worth moving:
+// then the visitor chooses. Nothing from storage goes into the address.
+function patchbayGo(site, rel) {
+  var target = site + rel;
+  var has = false;
+  try {
+    if (!localStorage.getItem('patchbay.moveDone')) {
+      var filled = function (k) {
+        var v = localStorage.getItem(k);
+        return !!v && v !== '[]' && v !== '{"model":null,"agent":null,"extras":[]}';
+      };
+      has = ['patchbay.rig', 'patchbay.saved', 'patchbay.compare', 'patchbay.benchExtra', 'hiprex-arena-voter', 'hiprex-arena-reviewer'].some(filled);
+    }
+  } catch (e) { /* storage blocked */ }
+  if (!has) return location.replace(target);
+  document.addEventListener('DOMContentLoaded', function () {
+    var link = function (text, href, then) {
+      var p = document.createElement('p');
+      var a = p.appendChild(document.createElement('a'));
+      a.textContent = text;
+      a.href = href;
+      if (then) a.addEventListener('click', then);
+      return p;
+    };
+    var h = document.createElement('h1');
+    h.textContent = 'Patchbay has moved';
+    var info = document.createElement('p');
+    info.textContent = 'This browser has saved Patchbay data at this old address. You can bring it with you, or continue without it.';
+    document.body.replaceChildren(h, info,
+      link('Bring my data', site + 'move/#from=' + encodeURIComponent(rel)),
+      link('Continue without it', target, function () { try { localStorage.setItem('patchbay.moveDone', '1'); } catch (e) { /* ignore */ } }));
+  });
+}
+patchbayGo("https://patchbay-ai.pages.dev/", "browse/plugins-and-extensions/" + location.search + location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://patchbay-ai.pages.dev/browse/plugins-and-extensions/"></noscript>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="sh"><a class="brand" href="../../">Patchbay <span>by Hiprex Labs</span></a><nav aria-label="Primary"><a href="../../#/directory">Directory</a> <a href="../../#/wiring">Wiring</a> <a href="../../#/compare">Compare</a> <a href="../../#/rig">Rig builder</a> <a href="../../#/bench">Cost bench</a> <a href="../../#/ledger">Ledger</a></nav></header>
-<main id="main"><nav aria-label="Breadcrumb"><a href="../../">Patchbay</a> / <a href="../../entries/">All entries</a> / Plugins and extensions</nav><h1>Plugins and extensions</h1><p>9 listings, collected 17 December 2026 from each project's own pages. They were read, not installed or tested, and are listed alphabetically, not ranked. <a href="../../#/catalog">Search and filter them in the Catalog</a>.</p><ul class="cats"><li><h2>Build Web Apps <small>OpenAI</small></h2><p>Web app development plugin discoverable in OpenAI’s plugin repository; review the plugin manifest and available tools.</p><p><a href="https://github.com/openai/plugins" rel="noopener noreferrer">Source code</a></p></li>
-<li><h2>Claude Code Hooks <small>Anthropic</small></h2><p>Configures actions at documented Claude Code lifecycle events; hooks can execute with the user’s permissions.</p><p><a href="https://code.claude.com/docs/en/hooks" rel="noopener noreferrer">Documentation</a></p></li>
-<li><h2>Claude Code Official Plugins <small>Anthropic</small></h2><p>Curated Claude Code plugin marketplace with individual manifests and installation guidance.</p><p><a href="https://github.com/anthropics/claude-plugins-official" rel="noopener noreferrer">Source code</a></p></li>
-<li><h2>Composio <small>ComposioHQ</small></h2><p>Provides a tool catalog, SDKs and managed authentication connecting agent applications to external services. Review OAuth scopes and account handling.</p><p><strong>Limitations:</strong> SDK license applies to the source repository rather than hosted pricing or terms. Minimize OAuth scopes and review managed token handling.</p><p><a href="https://docs.composio.dev/" rel="noopener noreferrer">Documentation</a> · <a href="https://github.com/ComposioHQ/composio" rel="noopener noreferrer">Source code</a> · <a href="https://composio.dev/" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Continue for VS Code <small>Continue</small></h2><p>Marketplace distribution of Continue for VS Code; provider billing belongs to the selected backend.</p><p><a href="https://marketplace.visualstudio.com/items?itemName=Continue.continue" rel="noopener noreferrer">Documentation</a></p></li>
-<li><h2>GitHub Copilot for VS Code <small>GitHub</small></h2><p>Marketplace distribution of Copilot editor integration; supported features and usage depend on account and editor.</p><p><a href="https://marketplace.visualstudio.com/items?itemName=GitHub.copilot" rel="noopener noreferrer">Documentation</a></p></li>
-<li><h2>Kiro Powers <small>Amazon Web Services</small></h2><p>Bundles agent guidance and supporting integrations that can be activated for relevant tasks.</p><p><a href="https://kiro.dev/docs/powers/" rel="noopener noreferrer">Documentation</a></p></li>
-<li><h2>OpenCode Plugins <small>OpenCode contributors</small></h2><p>Extends OpenCode with supported hooks and plugin interfaces; installed plugin code should be reviewed.</p><p><a href="https://opencode.ai/docs/plugins/" rel="noopener noreferrer">Documentation</a></p></li>
-<li><h2>Pi Extensions <small>Pi contributors</small></h2><p>Pi TypeScript extensions can customize tools, events and UI behavior; execute only extensions you trust.</p><p><a href="https://github.com/earendil-works/pi" rel="noopener noreferrer">Source code</a></p></li></ul></main>
-<footer class="sf"><p>Patchbay is an independent, sourced reference made by Hiprex Labs. Not affiliated with, sponsored by or endorsed by any vendor listed. Product names and logos belong to their owners.</p><p><a href="../../#/ledger">How facts are graded</a> &middot; <a href="../../entries/">All entries</a> &middot; <a href="../../guides/claude-code-vs-codex/">Claude Code vs Codex</a> &middot; <a href="../../guides/what-is-mcp/">What is MCP</a> &middot; <a href="../../guides/browser-testing/">Browser testing</a> &middot; <a href="../../#/directory?fb=suggest">Suggest an entry</a> &middot; <a href="../../feed.xml">Changes feed</a></p></footer>
-</body>
+<body><p>Patchbay has moved to <a href="https://patchbay-ai.pages.dev/browse/plugins-and-extensions/">https://patchbay-ai.pages.dev/browse/plugins-and-extensions/</a>.</p></body>
 </html>

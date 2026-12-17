@@ -1,68 +1,45 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agent Skills (open format) (Standard) | Patchbay by Hiprex Labs</title>
-<meta name="description" content="Agent Skills (open format): Lightweight open format for extending agents: a folder with a SKILL.md (name, description, instructions) plus… 6 of 8 facts verified, each with its source.">
-<link rel="canonical" href="https://hiprex-labs.github.io/patchbay/entries/integration-agent-skills/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light dark">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Patchbay by Hiprex Labs">
-<meta property="og:title" content="Agent Skills (open format) (Standard) | Patchbay by Hiprex Labs">
-<meta property="og:description" content="Agent Skills (open format): Lightweight open format for extending agents: a folder with a SKILL.md (name, description, instructions) plus… 6 of 8 facts verified, each with its source.">
-<meta property="og:url" content="https://hiprex-labs.github.io/patchbay/entries/integration-agent-skills/">
-<meta property="og:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Patchbay: a sourced map of the AI toolchain, by Hiprex Labs">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Agent Skills (open format) (Standard) | Patchbay by Hiprex Labs">
-<meta name="twitter:description" content="Agent Skills (open format): Lightweight open format for extending agents: a folder with a SKILL.md (name, description, instructions) plus… 6 of 8 facts verified, each with its source.">
-<meta name="twitter:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-<link rel="alternate" type="application/atom+xml" title="Patchbay changes" href="../../feed.xml">
-<link rel="stylesheet" href="../../static.css">
-<script src="../../theme-init.js"></script>
+<title>Patchbay has moved</title>
+<link rel="canonical" href="https://patchbay-ai.pages.dev/entries/integration-agent-skills/">
+<script>// Inlined into every old-address page. Redirects at once, unless this browser holds data worth moving:
+// then the visitor chooses. Nothing from storage goes into the address.
+function patchbayGo(site, rel) {
+  var target = site + rel;
+  var has = false;
+  try {
+    if (!localStorage.getItem('patchbay.moveDone')) {
+      var filled = function (k) {
+        var v = localStorage.getItem(k);
+        return !!v && v !== '[]' && v !== '{"model":null,"agent":null,"extras":[]}';
+      };
+      has = ['patchbay.rig', 'patchbay.saved', 'patchbay.compare', 'patchbay.benchExtra', 'hiprex-arena-voter', 'hiprex-arena-reviewer'].some(filled);
+    }
+  } catch (e) { /* storage blocked */ }
+  if (!has) return location.replace(target);
+  document.addEventListener('DOMContentLoaded', function () {
+    var link = function (text, href, then) {
+      var p = document.createElement('p');
+      var a = p.appendChild(document.createElement('a'));
+      a.textContent = text;
+      a.href = href;
+      if (then) a.addEventListener('click', then);
+      return p;
+    };
+    var h = document.createElement('h1');
+    h.textContent = 'Patchbay has moved';
+    var info = document.createElement('p');
+    info.textContent = 'This browser has saved Patchbay data at this old address. You can bring it with you, or continue without it.';
+    document.body.replaceChildren(h, info,
+      link('Bring my data', site + 'move/#from=' + encodeURIComponent(rel)),
+      link('Continue without it', target, function () { try { localStorage.setItem('patchbay.moveDone', '1'); } catch (e) { /* ignore */ } }));
+  });
+}
+patchbayGo("https://patchbay-ai.pages.dev/", "entries/integration-agent-skills/" + location.search + location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://patchbay-ai.pages.dev/entries/integration-agent-skills/"></noscript>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="sh"><a class="brand" href="../../">Patchbay <span>by Hiprex Labs</span></a><nav aria-label="Primary"><a href="../../#/directory">Directory</a> <a href="../../#/wiring">Wiring</a> <a href="../../#/compare">Compare</a> <a href="../../#/rig">Rig builder</a> <a href="../../#/bench">Cost bench</a> <a href="../../#/ledger">Ledger</a></nav></header>
-<main id="main">
-<p class="crumb"><a href="../../entries/">All entries</a> &rsaquo; Standards</p>
-<h1>Agent Skills (open format)</h1>
-<p class="kind">Standard &middot; Anthropic (originator)</p>
-<p class="lede">Lightweight open format for extending agents: a folder with a SKILL.md (name, description, instructions) plus optional scripts, references and assets, loaded on demand through progressive disclosure.</p>
-<p><a class="btn" href="../../#/directory?e=integration-agent-skills">Open in the interactive directory</a> <a class="btn" href="../../#/wiring?focus=integration-agent-skills">See its wiring</a></p>
-<p class="links"><a href="https://agentskills.io" rel="noopener noreferrer">Website</a> &middot; <a href="https://agentskills.io/specification.md" rel="noopener noreferrer">Docs</a> &middot; <a href="https://github.com/agentskills/agentskills" rel="noopener noreferrer">Repository</a></p>
-<h2>Facts</h2><p class="muted">6 of 8 verified &middot; checked 2026-12-15. Each fact links to the page it came from.</p>
-<table><thead><tr><th scope="col">Fact</th><th scope="col">Value</th><th scope="col">Status</th><th scope="col">Source</th></tr></thead><tbody>
-<tr><th scope="row">Steward / governance</th><td>Originally developed by Anthropic and released as an open standard; open to ecosystem contributions; repo has GOVERNANCE.md and MAINTAINERS.md (contents not read)</td><td><span class="st st-fact">Verified</span></td><td><a href="https://agentskills.io" rel="noopener noreferrer">agentskills.io</a></td></tr>
-<tr><th scope="row">Specification</th><td>https://agentskills.io/specification.md</td><td><span class="st st-fact">Verified</span></td><td><a href="https://agentskills.io/specification.md" rel="noopener noreferrer">agentskills.io</a></td></tr>
-<tr><th scope="row">Current version</th><td><span class="muted">Left blank: could not be confirmed</span><br><small class="muted">no spec version number published on fetched pages</small></td><td><span class="st st-unavailable">Unavailable</span></td><td><a href="https://agentskills.io/specification.md" rel="noopener noreferrer">agentskills.io</a></td></tr>
-<tr><th scope="row">License</th><td>Code Apache-2.0; documentation CC-BY-4.0</td><td><span class="st st-fact">Verified</span></td><td><a href="https://github.com/agentskills/agentskills" rel="noopener noreferrer">github.com</a></td></tr>
-<tr><th scope="row">Format</th><td>SKILL.md with YAML frontmatter: name (required, max 64 chars), description (required, max 1024), optional license, compatibility, metadata, allowed-tools (experimental)</td><td><span class="st st-fact">Verified</span></td><td><a href="https://agentskills.io/specification.md" rel="noopener noreferrer">agentskills.io</a></td></tr>
-<tr><th scope="row">Adopters</th><td><span class="muted">Left blank: could not be confirmed</span><br><small class="muted">site has a Client Showcase page but its list did not render in the fetch; no client names verified</small></td><td><span class="st st-unavailable">Unavailable</span></td><td><a href="https://agentskills.io/clients.md" rel="noopener noreferrer">agentskills.io</a></td></tr>
-<tr><th scope="row">Repo created</th><td>2025-12-16</td><td><span class="st st-fact">Verified</span></td><td><a href="https://api.github.com/repos/agentskills/agentskills" rel="noopener noreferrer">api.github.com</a></td></tr>
-<tr><th scope="row">GitHub stars</th><td>28,153</td><td><span class="st st-fact">Verified</span></td><td><a href="https://api.github.com/repos/agentskills/agentskills" rel="noopener noreferrer">api.github.com</a></td></tr>
-</tbody></table>
-<h2>Connections (11)</h2><ul class="conns">
-<li>Agent Skills (open format) supports <a href="../../entries/agent-claude-code/">Claude Code</a>, according to <a href="https://github.com/anthropics/skills" rel="noopener noreferrer">github.com</a></li>
-<li>Agent Skills (open format) integrates with <a href="../../entries/integration-mcp/">Model Context Protocol (MCP)</a>, according to <a href="https://modelcontextprotocol.io/specification/latest" rel="noopener noreferrer">modelcontextprotocol.io</a></li>
-<li><a href="../../entries/agent-claude-code/">Claude Code</a> supports Agent Skills (open format), according to <a href="https://code.claude.com/docs/en/overview" rel="noopener noreferrer">code.claude.com</a></li>
-<li><a href="../../entries/agent-codex-cli/">Codex CLI</a> supports Agent Skills (open format), according to <a href="https://learn.chatgpt.com/docs/build-skills" rel="noopener noreferrer">learn.chatgpt.com</a></li>
-<li><a href="../../entries/agent-gemini-cli/">Gemini CLI</a> supports Agent Skills (open format), according to <a href="https://geminicli.com/docs/" rel="noopener noreferrer">geminicli.com</a></li>
-<li><a href="../../entries/agent-opencode/">OpenCode</a> supports Agent Skills (open format), according to <a href="https://opencode.ai/docs/skills/" rel="noopener noreferrer">opencode.ai</a></li>
-<li><a href="../../entries/integration-mcp/">Model Context Protocol (MCP)</a> integrates with Agent Skills (open format), according to <a href="https://modelcontextprotocol.io/specification/latest" rel="noopener noreferrer">modelcontextprotocol.io</a></li>
-<li><a href="../../entries/skill-frontend-design/">frontend-design</a> implements Agent Skills (open format), according to <a href="https://raw.githubusercontent.com/anthropics/skills/main/README.md" rel="noopener noreferrer">raw.githubusercontent.com</a></li>
-<li><a href="../../entries/skill-skill-creator/">skill-creator</a> implements Agent Skills (open format), according to <a href="https://raw.githubusercontent.com/anthropics/skills/main/README.md" rel="noopener noreferrer">raw.githubusercontent.com</a></li>
-<li><a href="../../entries/skill-vercel-agent-skills/">Vercel Agent Skills</a> implements Agent Skills (open format), according to <a href="https://github.com/vercel-labs/agent-skills" rel="noopener noreferrer">github.com</a></li>
-<li><a href="../../entries/tool-claude-agent-sdk/">Claude Agent SDK</a> supports Agent Skills (open format), according to <a href="https://code.claude.com/docs/en/agent-sdk/overview" rel="noopener noreferrer">code.claude.com</a></li>
-</ul>
-<p class="report"><a href="../../#/directory?e=integration-agent-skills&amp;fb=correction">Report a wrong or missing fact about Agent Skills (open format)</a></p>
-<!-- patchbay-pricing --><section aria-labelledby="verified-pricing"><h2 id="verified-pricing">Verified pricing</h2><p>No verified structured plans available.</p><p><a href="../../pricing/?id=integration-agent-skills">Browse pricing and free alternatives</a></p></section><!-- patchbay-pricing --></main>
-<footer class="sf"><p>Patchbay is an independent, sourced reference made by Hiprex Labs. Not affiliated with, sponsored by or endorsed by any vendor listed. Product names and logos belong to their owners.</p><p><a href="../../#/ledger">How facts are graded</a> &middot; <a href="../../entries/">All entries</a> &middot; <a href="../../guides/claude-code-vs-codex/">Claude Code vs Codex</a> &middot; <a href="../../guides/what-is-mcp/">What is MCP</a> &middot; <a href="../../guides/browser-testing/">Browser testing</a> &middot; <a href="../../#/directory?fb=suggest">Suggest an entry</a> &middot; <a href="../../feed.xml">Changes feed</a></p></footer>
-</body>
+<body><p>Patchbay has moved to <a href="https://patchbay-ai.pages.dev/entries/integration-agent-skills/">https://patchbay-ai.pages.dev/entries/integration-agent-skills/</a>.</p></body>
 </html>

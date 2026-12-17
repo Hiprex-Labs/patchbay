@@ -1,52 +1,45 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Memory and context tools: 16 sourced listings | Patchbay</title>
-<meta name="description" content="16 memory and context tools with what each does and links to its documentation, including ast-grep, bloop, Claude-Mem.">
-<link rel="canonical" href="https://hiprex-labs.github.io/patchbay/browse/memory-and-context/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light dark">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Patchbay by Hiprex Labs">
-<meta property="og:title" content="Memory and context tools: 16 sourced listings | Patchbay">
-<meta property="og:description" content="16 memory and context tools with what each does and links to its documentation, including ast-grep, bloop, Claude-Mem.">
-<meta property="og:url" content="https://hiprex-labs.github.io/patchbay/browse/memory-and-context/">
-<meta property="og:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Patchbay: a sourced map of the AI toolchain, by Hiprex Labs">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Memory and context tools: 16 sourced listings | Patchbay">
-<meta name="twitter:description" content="16 memory and context tools with what each does and links to its documentation, including ast-grep, bloop, Claude-Mem.">
-<meta name="twitter:image" content="https://hiprex-labs.github.io/patchbay/og.png">
-<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-<link rel="alternate" type="application/atom+xml" title="Patchbay changes" href="../../feed.xml">
-<link rel="stylesheet" href="../../static.css">
-<script src="../../theme-init.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Patchbay","item":"https://hiprex-labs.github.io/patchbay/"},{"@type":"ListItem","position":2,"name":"All entries","item":"https://hiprex-labs.github.io/patchbay/entries/"},{"@type":"ListItem","position":3,"name":"Memory and context tools","item":"https://hiprex-labs.github.io/patchbay/browse/memory-and-context/"}]}</script>
+<title>Patchbay has moved</title>
+<link rel="canonical" href="https://patchbay-ai.pages.dev/browse/memory-and-context/">
+<script>// Inlined into every old-address page. Redirects at once, unless this browser holds data worth moving:
+// then the visitor chooses. Nothing from storage goes into the address.
+function patchbayGo(site, rel) {
+  var target = site + rel;
+  var has = false;
+  try {
+    if (!localStorage.getItem('patchbay.moveDone')) {
+      var filled = function (k) {
+        var v = localStorage.getItem(k);
+        return !!v && v !== '[]' && v !== '{"model":null,"agent":null,"extras":[]}';
+      };
+      has = ['patchbay.rig', 'patchbay.saved', 'patchbay.compare', 'patchbay.benchExtra', 'hiprex-arena-voter', 'hiprex-arena-reviewer'].some(filled);
+    }
+  } catch (e) { /* storage blocked */ }
+  if (!has) return location.replace(target);
+  document.addEventListener('DOMContentLoaded', function () {
+    var link = function (text, href, then) {
+      var p = document.createElement('p');
+      var a = p.appendChild(document.createElement('a'));
+      a.textContent = text;
+      a.href = href;
+      if (then) a.addEventListener('click', then);
+      return p;
+    };
+    var h = document.createElement('h1');
+    h.textContent = 'Patchbay has moved';
+    var info = document.createElement('p');
+    info.textContent = 'This browser has saved Patchbay data at this old address. You can bring it with you, or continue without it.';
+    document.body.replaceChildren(h, info,
+      link('Bring my data', site + 'move/#from=' + encodeURIComponent(rel)),
+      link('Continue without it', target, function () { try { localStorage.setItem('patchbay.moveDone', '1'); } catch (e) { /* ignore */ } }));
+  });
+}
+patchbayGo("https://patchbay-ai.pages.dev/", "browse/memory-and-context/" + location.search + location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://patchbay-ai.pages.dev/browse/memory-and-context/"></noscript>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="sh"><a class="brand" href="../../">Patchbay <span>by Hiprex Labs</span></a><nav aria-label="Primary"><a href="../../#/directory">Directory</a> <a href="../../#/wiring">Wiring</a> <a href="../../#/compare">Compare</a> <a href="../../#/rig">Rig builder</a> <a href="../../#/bench">Cost bench</a> <a href="../../#/ledger">Ledger</a></nav></header>
-<main id="main"><nav aria-label="Breadcrumb"><a href="../../">Patchbay</a> / <a href="../../entries/">All entries</a> / Memory and context tools</nav><h1>Memory and context tools</h1><p>16 listings, collected 17 December 2026 from each project's own pages. They were read, not installed or tested, and are listed alphabetically, not ranked. <a href="../../#/catalog">Search and filter them in the Catalog</a>.</p><ul class="cats"><li><h2>ast-grep <small>ast-grep</small></h2><p>Provides syntax-aware search and rewrite using code patterns. Complements agent context retrieval without requiring an LLM for matching.</p><p><a href="https://github.com/ast-grep/ast-grep" rel="noopener noreferrer">Source code</a> · <a href="https://ast-grep.github.io/" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>bloop <small>BloopAI</small></h2><p>Repository for a code search tool. Verify product status, supported versions and deployment conditions before recommending.</p><p><a href="https://github.com/BloopAI/bloop" rel="noopener noreferrer">Source code</a> · <a href="https://bloop.ai/" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Claude-Mem <small>thedotmack</small></h2><p>Captures activity during supported agent sessions, summarizes it and retrieves relevant context in later sessions. Review retention and minimization before indexing client work.</p><p><strong>Limitations:</strong> Review retention, storage and model provider configuration before collecting session data.</p><p><a href="https://github.com/thedotmack/claude-mem" rel="noopener noreferrer">Source code</a> · <a href="https://claude-mem.ai/" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Codebase Memory MCP <small>DeusData</small></h2><p>Indexes code, documentation and infrastructure relationships into a persistent local project graph for programmatic queries.</p><p><strong>Limitations:</strong> Check parser coverage and indexing exclusions. A local graph can store proprietary code relationships.</p><p><a href="https://github.com/DeusData/codebase-memory-mcp" rel="noopener noreferrer">Source code</a> · <a href="https://deusdata.github.io/codebase-memory-mcp/" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Cognee <small>topoteretes</small></h2><p>Ingests data and exposes graph-backed search and retrieval for AI workflows. Connector and storage support depend on configuration.</p><p><a href="https://github.com/topoteretes/cognee" rel="noopener noreferrer">Source code</a> · <a href="https://www.cognee.ai/" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Context Mode <small>mksglu</small></h2><p>Runs tools outside the main context and retrieves indexed output with SQLite full-text search. Review command execution and indexing scope first.</p><p><strong>Limitations:</strong> Review the hooks and their permissions. Token reduction benchmarks from the project are workload-specific.</p><p><a href="https://github.com/mksglu/context-mode" rel="noopener noreferrer">Source code</a> · <a href="https://contextmode.ai/" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Graphify <small>Graphify-Labs</small></h2><p>Builds a queryable graph from code and project documents. Static parsing can establish structural edges, while document interpretations require separate review.</p><p><strong>Limitations:</strong> Treat inferred graph edges separately from deterministic AST results.</p><p><a href="https://github.com/Graphify-Labs/graphify" rel="noopener noreferrer">Source code</a></p></li>
-<li><h2>Graphiti <small>getzep</small></h2><p>Builds temporal knowledge graphs from structured or unstructured data. Check model and graph storage requirements before deployment.</p><p><a href="https://github.com/getzep/graphiti" rel="noopener noreferrer">Source code</a> · <a href="https://help.getzep.com/graphiti" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Letta <small>letta-ai</small></h2><p>Provides long-lived agents and memory management. Separate hosting, model and data-retention decisions are required.</p><p><a href="https://github.com/letta-ai/letta" rel="noopener noreferrer">Source code</a> · <a href="https://docs.letta.com/" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>M3-Agent <small>ByteDance-Seed</small></h2><p>Research implementation for long-term multimodal agent memory. Review reproducibility and supported models before applying it to coding.</p><p><a href="https://github.com/ByteDance-Seed/m3-agent" rel="noopener noreferrer">Source code</a></p></li>
-<li><h2>Mem0 <small>mem0ai</small></h2><p>Extracts and recalls memories across conversations, with self-hosted library and hosted options. Storage and inference requirements are deployment-specific.</p><p><a href="https://github.com/mem0ai/mem0" rel="noopener noreferrer">Source code</a> · <a href="https://mem0.ai/" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Repomix <small>yamadashy</small></h2><p>Bundles selected repository content for LLM context and offers CLI and MCP surfaces. Check inclusion rules and inspect exports before sending material to a provider.</p><p><strong>Limitations:</strong> An unrestricted MCP instance can see files readable by the host user. Repository config can execute code when loaded outside sandbox mode. Inspect exports for secrets.</p><p><a href="https://repomix.com/guide/mcp-server" rel="noopener noreferrer">Documentation</a> · <a href="https://github.com/yamadashy/repomix" rel="noopener noreferrer">Source code</a> · <a href="https://repomix.com/" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Serena <small>oraios</small></h2><p>Offers symbolic retrieval and editing via MCP, with language-specific tooling. Language and workspace configuration affect available operations.</p><p><strong>Limitations:</strong> Language backend and indexing affect available operations. Limit project and tool permissions when enabling writes.</p><p><a href="https://github.com/oraios/serena" rel="noopener noreferrer">Source code</a> · <a href="https://oraios.github.io/serena" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Supermemory <small>supermemoryai</small></h2><p>Offers memory and context tooling for AI applications. Evaluate provider retention, auth and current hosting terms separately.</p><p><a href="https://github.com/supermemoryai/supermemory" rel="noopener noreferrer">Source code</a> · <a href="https://supermemory.ai/docs" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Tree-sitter <small>tree-sitter</small></h2><p>Produces syntax trees and updates them incrementally. This is a parsing dependency for tools, rather than a standalone AI memory service.</p><p><a href="https://github.com/tree-sitter/tree-sitter" rel="noopener noreferrer">Source code</a> · <a href="https://tree-sitter.github.io/" rel="noopener noreferrer">Website</a></p></li>
-<li><h2>Zoekt <small>sourcegraph</small></h2><p>Indexes repositories for fast trigram search. Useful as a search layer when structured agent memory is unnecessary.</p><p><a href="https://github.com/sourcegraph/zoekt" rel="noopener noreferrer">Source code</a></p></li></ul></main>
-<footer class="sf"><p>Patchbay is an independent, sourced reference made by Hiprex Labs. Not affiliated with, sponsored by or endorsed by any vendor listed. Product names and logos belong to their owners.</p><p><a href="../../#/ledger">How facts are graded</a> &middot; <a href="../../entries/">All entries</a> &middot; <a href="../../guides/claude-code-vs-codex/">Claude Code vs Codex</a> &middot; <a href="../../guides/what-is-mcp/">What is MCP</a> &middot; <a href="../../guides/browser-testing/">Browser testing</a> &middot; <a href="../../#/directory?fb=suggest">Suggest an entry</a> &middot; <a href="../../feed.xml">Changes feed</a></p></footer>
-</body>
+<body><p>Patchbay has moved to <a href="https://patchbay-ai.pages.dev/browse/memory-and-context/">https://patchbay-ai.pages.dev/browse/memory-and-context/</a>.</p></body>
 </html>
