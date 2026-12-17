@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Tool Pricing · Patchbay</title><meta name="description" content="Explore sourced AI tool plans, free tiers, subscriptions and API rates in Patchbay. Compare matching billing units and review your Rig costs.">
+<link rel="canonical" href="https://hiprex-labs.github.io/patchbay/pricing/"><meta property="og:title" content="AI Tool Pricing · Patchbay">
+<link rel="stylesheet" href="../static.css"><link rel="stylesheet" href="./pricing.css"><script type="module" src="./explorer.mjs"></script>
+</head><body class="pricing-page"><header class="price-header"><a href="../">Patchbay</a><nav aria-label="Patchbay"><a href="../#/directory">Directory</a><a href="../#/rig">Rig Builder</a><a href="../#/bench">Cost Bench</a></nav></header>
+<main class="price-main"><h1>AI tool pricing</h1><p>Explore free options, subscriptions and usage rates. Price sorting and ranges use one billing unit at a time.</p>
+<section id="price-rig" hidden aria-labelledby="rig-title"><h2 id="rig-title">Your saved Rig</h2><ul></ul></section>
+<form id="price-filters"><label class="price-search">Search catalog<input name="search" type="search" placeholder="Try Copilot, local, or MCP"></label>
+<label>Pricing type<select name="mode"><option value="">All types</option></select></label>
+<label>Sort<select name="sort"><option value="relevance">Relevance</option><option value="cheapest">Lowest starting price</option><option value="highest-start">Highest starting price</option><option value="highest-plan">Highest listed plan</option></select></label>
+<details id="price-advanced"><summary>Billing and price range</summary><div class="price-fields">
+<label>Price basis<select name="basis"></select></label><label>Billing period<select name="billing"><option value="monthly">Monthly</option><option value="annual">Annual</option></select></label>
+<label>Currency<select name="currency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option></select></label>
+<label>Minimum<input name="min" type="number" min="0" step="any" placeholder="Any"></label><label>Maximum<input name="max" type="number" min="0" step="any" placeholder="Any"></label></div><p id="fx-note"></p></details>
+</form>
+<p id="price-status" role="status">Loading catalog…</p><div id="price-results"></div><button type="button" id="price-more" hidden>Show more tools</button>
+<noscript><p>Enable JavaScript to filter the pricing catalog or browse the <a href="../entries/">static directory</a>.</p></noscript>
+</main></body></html>
