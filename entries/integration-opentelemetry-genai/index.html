@@ -5,24 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Patchbay has moved</title>
 <link rel="canonical" href="https://patchbay-ai.pages.dev/entries/integration-opentelemetry-genai/">
-<script>// Inlined into every old-address page. Redirects at once, unless this browser holds data worth moving:
-// then the new site's import page opens. Nothing from storage goes into the address.
+<script>// Inlined into every old-address page: go to the same page on the new site at once.
+// Saved browser data stays here and can still be imported from <new site>/move/.
 function patchbayGo(site, rel) {
-  var target = site + rel;
-  var has = false;
-  try {
-    if (!localStorage.getItem('patchbay.moveDone')) {
-      var filled = function (k) {
-        var v = localStorage.getItem(k);
-        return !!v && v !== '[]' && v !== '{"model":null,"agent":null,"extras":[]}';
-      };
-      has = ['patchbay.rig', 'patchbay.saved', 'patchbay.compare', 'patchbay.benchExtra', 'hiprex-arena-voter', 'hiprex-arena-reviewer'].some(filled);
-    }
-  } catch (e) { /* storage blocked */ }
-  if (!has) return location.replace(target);
-  // Saved data: go to the new site's import page at once, and offer it only this once.
-  try { localStorage.setItem('patchbay.moveDone', '1'); } catch (e) { /* ignore */ }
-  location.replace(site + 'move/#from=' + encodeURIComponent(rel));
+  location.replace(site + rel);
 }
 patchbayGo("https://patchbay-ai.pages.dev/", "entries/integration-opentelemetry-genai/" + location.search + location.hash)</script>
 <noscript><meta http-equiv="refresh" content="0; url=https://patchbay-ai.pages.dev/entries/integration-opentelemetry-genai/"></noscript>
