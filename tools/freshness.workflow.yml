@@ -17,7 +17,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,6 +29,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node tools/freshness-check.mjs data/dataset.json --out "$RUNNER_TEMP/report.md"
+      - name: Report registry changes (nothing is published or committed)
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          REGISTRY_DIR=data/registry node tools/registry.mjs --check
+          cat reports/registry-changes.md >> "$RUNNER_TEMP/report.md"
       - name: Open or update the freshness issue
         env:
           GH_TOKEN: ${{ github.token }}
