@@ -6,7 +6,7 @@
 <title>Patchbay has moved</title>
 <link rel="canonical" href="https://patchbay-ai.pages.dev/entries/integration-opentelemetry-genai/">
 <script>// Inlined into every old-address page. Redirects at once, unless this browser holds data worth moving:
-// then the visitor chooses. Nothing from storage goes into the address.
+// then the new site's import page opens. Nothing from storage goes into the address.
 function patchbayGo(site, rel) {
   var target = site + rel;
   var has = false;
@@ -20,23 +20,9 @@ function patchbayGo(site, rel) {
     }
   } catch (e) { /* storage blocked */ }
   if (!has) return location.replace(target);
-  document.addEventListener('DOMContentLoaded', function () {
-    var link = function (text, href, then) {
-      var p = document.createElement('p');
-      var a = p.appendChild(document.createElement('a'));
-      a.textContent = text;
-      a.href = href;
-      if (then) a.addEventListener('click', then);
-      return p;
-    };
-    var h = document.createElement('h1');
-    h.textContent = 'Patchbay has moved';
-    var info = document.createElement('p');
-    info.textContent = 'This browser has saved Patchbay data at this old address. You can bring it with you, or continue without it.';
-    document.body.replaceChildren(h, info,
-      link('Bring my data', site + 'move/#from=' + encodeURIComponent(rel)),
-      link('Continue without it', target, function () { try { localStorage.setItem('patchbay.moveDone', '1'); } catch (e) { /* ignore */ } }));
-  });
+  // Saved data: go to the new site's import page at once, and offer it only this once.
+  try { localStorage.setItem('patchbay.moveDone', '1'); } catch (e) { /* ignore */ }
+  location.replace(site + 'move/#from=' + encodeURIComponent(rel));
 }
 patchbayGo("https://patchbay-ai.pages.dev/", "entries/integration-opentelemetry-genai/" + location.search + location.hash)</script>
 <noscript><meta http-equiv="refresh" content="0; url=https://patchbay-ai.pages.dev/entries/integration-opentelemetry-genai/"></noscript>
